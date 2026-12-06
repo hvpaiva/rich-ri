@@ -1,4 +1,4 @@
-FROM docker.io/library/ruby:4.0.9-slim-trixie@sha256:88f0d8f1f2f7829c8c85c5cfee774f7ac936a7ba460e904e8c873b6a7f96c311
+FROM docker.io/library/ruby:4.0.10-slim-trixie@sha256:ccc3afdcf3fdf474e7faea6b82ee071e5744c1c045bbf126cc9ecd407f8ce0df
 
 RUN apt-get update -qq && apt-get install -y --no-install-recommends \
       bash bash-completion zsh fish build-essential libyaml-dev \
